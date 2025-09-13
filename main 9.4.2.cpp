@@ -1,5 +1,5 @@
 //This program reads from file and writes the output using structures.
-//Programmer: Maria Psomas
+//Programmer: Badtothebunny
 #include <iostream>
 #include <fstream>
 #include <string>
@@ -39,3 +39,4 @@ int main(int argc, char** argv) {
 	}
 	return 0;
 }
+
